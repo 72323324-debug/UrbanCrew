@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Urban Crew | Inicio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="imagen/favicon.jpg">
+  <link rel="apple-touch-icon" href="imagen/favicon.jpg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">ModaStyle</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">Más</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+            <li><a class="dropdown-item active" href="noticias.html">Noticias</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div style="margin-top:80px"></div>
+
+<div class="container my-5">
+
+  <h2 class="text-center mb-5">Novedades y Preguntas del Sistema</h2>
+
+  <div class="row">
+
+    <div class="col-lg-8">
+      <h5 class="mb-3">Alertas Categorizadas (Tabs)</h5>
+
+      <ul class="nav nav-tabs" id="alertasTab" role="tablist">
+        <li class="nav-item">
+          <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#todas">Todas (3)</button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" data-bs-toggle="tab" data-bs-target="#exito">Éxito (1)</button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" data-bs-toggle="tab" data-bs-target="#critico">Crítico (1)</button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" data-bs-toggle="tab" data-bs-target="#aviso">Aviso (1)</button>
+        </li>
+      </ul>
+
+      <div class="tab-content border border-top-0 p-3">
+
+        <div class="tab-pane fade show active" id="todas">
+          <div class="alert alert-success">
+            <strong>[Éxito]</strong> Se ha lanzado la nueva colección Primavera–Verano 2025.
+          </div>
+          <div class="alert alert-danger">
+            <strong>[Crítico]</strong> Retraso temporal en el envío de algunos pedidos.
+          </div>
+          <div class="alert alert-warning">
+            <strong>[Aviso]</strong> El sistema estará en mantenimiento este fin de semana.
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="exito">
+          <div class="alert alert-success">
+            <strong>[Éxito]</strong> Se ha lanzado la nueva colección Primavera–Verano 2025.
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="critico">
+          <div class="alert alert-danger">
+            <strong>[Crítico]</strong> Retraso temporal en el envío de algunos pedidos.
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="aviso">
+          <div class="alert alert-warning">
+            <strong>[Aviso]</strong> El sistema estará en mantenimiento este fin de semana.
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <h5 class="mb-3">Preguntas Frecuentes</h5>
+
+      <div class="accordion" id="faq">
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq1">
+              ¿Cuándo estará disponible la nueva colección?
+            </button>
+          </h2>
+          <div id="faq1" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              La nueva colección estará disponible a partir del 30 de noviembre en nuestra tienda online.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+              ¿Cómo reporto un problema con mi pedido?
+            </button>
+          </h2>
+          <div id="faq2" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              Puedes contactarnos desde la sección de contacto o escribirnos directamente por correo.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+              ¿Habrá descuentos próximamente?
+            </button>
+          </h2>
+          <div id="faq3" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              Sí, tendremos promociones especiales durante campañas y fechas importantes.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="bg-dark text-white p-3 mt-5">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+      <div class="col-md-4 text-start">
+        <small>Curso de Diseño y Desarrollo Web</small>
+      </div>
+      <div class="col-md-4 text-center">
+        <small>Evaluación Integral ISIL © 2025-II</small>
+      </div>
+      <div class="col-md-4 text-end">
+        <a href="#" class="text-white me-3 fs-5"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white me-3 fs-5"><i class="bi bi-youtube"></i></a>
+        <a href="#" class="text-white fs-5"><i class="bi bi-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
